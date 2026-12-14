@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+}
+
+.header__menu-list {
+  display: flex;
+  gap: 33px;
+  list-style: circle;
+}
+
+.header__menu-item--first-item {
+  list-style: none
+}
