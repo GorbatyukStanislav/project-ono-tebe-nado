@@ -1,6 +1,11 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family: 'Raleway', sans-serif;  /*устанавливаем основной шрифт. тот который преобладает на странице*/
-  font-weight: 400;
   margin: 0 auto;  /*Сбрасываем стандартные отступы которые устанавливает браузер по умолчанию*/
   width: 1100px;
 }
@@ -18,4 +23,12 @@ ol,
 blockquote  {
   margin: 0;
   padding: 0;
+}
+
+img {
+  width: 100%;
+}
+
+a {
+  color: inherit;
 }
